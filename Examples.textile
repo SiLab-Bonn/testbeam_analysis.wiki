@@ -1,12 +1,10 @@
-# Example plots
+Example plots
 &nbsp;
 Correlation plot
 !{width:400px}rowcorrdata.PNG!
 &nbsp;
 Alignment plots
 !{width:400px}rowcorr.PNG!
-&nbsp;
-Correlation plot
 !{width:400px}rowcorr_2.PNG!
 &nbsp;
 Cluster size
