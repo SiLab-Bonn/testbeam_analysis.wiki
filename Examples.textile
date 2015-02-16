@@ -1,4 +1,4 @@
-Example plots
+*Example plots*
 &nbsp;
 Correlation plot
 !{width:400px}rowcorrdata.PNG!
