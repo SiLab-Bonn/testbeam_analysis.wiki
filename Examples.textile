@@ -1,3 +1,23 @@
+# Example plots
 &nbsp;
-!{width:400px}PyDev.jpg!
+Correlation plot
+!{width:400px}rowcorrdata.PNG!
+&nbsp;
+Alignment plots
+!{width:400px}rowcorr.PNG!
+&nbsp;
+Correlation plot
+!{width:400px}rowcorr_2.PNG!
+&nbsp;
+Cluster size
+!{width:400px}ClusterSize.PNG!
+&nbsp;
+Event display
+!{width:400px}EventDisplay.PNG!
+&nbsp;
+Residuals
+!{width:400px}Residuals.PNG!
+&nbsp;
+Sensor efficiency
+!{width:400px}Efficiency.PNG!
 &nbsp;
