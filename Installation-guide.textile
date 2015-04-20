@@ -32,7 +32,6 @@ Select the Python executable in /home/<username>/anaconda/bin/ on *Linux* or c:\
 More details are given "here":http://docs.continuum.io/anaconda/ide_integration.html.
 &nbsp;
 # *Installing Required Python Packages*
-# Installing Python Packages
 Open a console and type one by one:
 <pre>conda update conda</pre><pre>conda install numpy cython pytables scipy matplotlib pandas pyserial bitarray nose pyzmq pyyaml</pre><pre>pip install progressbar-latest pyvisa pyvisa-py pyqtgraph mock</pre>On *Windows* additionally run:
 <pre>conda install pywin32</pre>
